@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CoolMarkat - Crafting Marketplace</title>
+	<style>
+		body {
+			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+			margin: 0;
+			background: #f7f7f7;
+		}
+		header {
+			background: #4a90e2;
+			color: #fff;
+			padding: 1rem 2rem;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+		nav a {
+			color: #fff;
+			margin-left: 1.5rem;
+			text-decoration: none;
+			font-weight: 500;
+		}
+		.container {
+			max-width: 1100px;
+			margin: 2rem auto;
+			padding: 1rem;
+		}
+		.products {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+			gap: 2rem;
+		}
+		.product {
+			background: #fff;
+			border-radius: 8px;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+			padding: 1rem;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+		.product img {
+			width: 100%;
+			max-width: 180px;
+			border-radius: 6px;
+			margin-bottom: 1rem;
+		}
+		.product h3 {
+			margin: 0.5rem 0 0.2rem 0;
+		}
+		.product p {
+			color: #555;
+			font-size: 0.95rem;
+		}
+		.product .price {
+			color: #4a90e2;
+			font-weight: bold;
+			margin: 0.5rem 0;
+		}
+		.product button {
+			background: #4a90e2;
+			color: #fff;
+			border: none;
+			padding: 0.5rem 1.2rem;
+			border-radius: 4px;
+			cursor: pointer;
+			font-size: 1rem;
+			transition: background 0.2s;
+		}
+		.product button:hover {
+			background: #357ab8;
+		}
+		footer {
+			text-align: center;
+			padding: 1rem;
+			background: #eee;
+			color: #666;
+			margin-top: 2rem;
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<div style="font-size:1.5rem;font-weight:bold;">CoolMarkat</div>
+		<nav>
+			<a href="file:///C:/Users/Admin/Downloads/CoolMarkat/CoolMarkat.html">Home</a>
+			<a href="https://www.temu.com/">Shop</a>
+			<a href="https://myaccount.google.com/?hl=ru&utm_source=OGB&utm_medium=act&gar=WzJd">About</a>
+			<a href="https://t.me/CoolMarket2025">Contact</a>
+		</nav>
+	</header>
+	<div class="container">
+		<h1>Featured Crafts</h1>
+		<div class="products">
+			<div class="product">
+				<img src="https://cdn.thewirecutter.com/wp-content/media/2025/09/BG-IPHONE-2048px_IPHONE-17-PRO-MAX_BACK.jpg?auto=webp&quality=75&width=1024" alt="iphone17promax">
+				<h3>Iphone 17 pro max</h3>
+                <p>Introducing iPhone 17 Pro and iPhone 17 Pro Max, designed from the inside out to be the most powerful iPhone models ever made. At the core of the new design is a heat-forged aluminum unibody enclosure that maximizes performance, battery capacity, and durability.</p>
+				<div class="price">$1099</div>
+				<button>Add to Cart</button>
+			</div>
+			<div class="product">
+				<img src="https://img.kwcdn.com/product/fancy/d27feb65-57cb-4e02-a02c-46553893e57e.jpg?imageView2/2/w/800/q/70/format/webp" alt="Wooden Toy Car">
+				<h3>Lamp CR7</h3>
+				<p>3D football star touch night light</p>
+				<div class="price">$8.26</div>
+				<button>Add to Cart</button>
+			</div> 
+			<div class="product">
+				<img src="data:image/jpeg;base64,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" alt="Knitted Scarf">
+				<h3>PlayStation 5</h3>
+				<p>Feel incredible gaming possibilities that go beyond the extraordinary with PlayStation®5 and PS5® Digital Edition consoles.</p>
+				<div class="price">$499.99</div>
+				<button>Add to Cart</button>
+			</div>
+		</div>
+	</div>
+	<footer>
+		&copy; 2025 CoolMarkat. All rights reserved.
+	</footer>
+</body>
+</html>
